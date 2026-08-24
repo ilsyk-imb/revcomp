@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/revcomp/static/css/main.a0a9bdad.css",
+    "main.js": "/revcomp/static/js/main.c55e16b2.js",
+    "static/js/453.3852239a.chunk.js": "/revcomp/static/js/453.3852239a.chunk.js",
+    "index.html": "/revcomp/index.html",
+    "main.a0a9bdad.css.map": "/revcomp/static/css/main.a0a9bdad.css.map",
+    "main.c55e16b2.js.map": "/revcomp/static/js/main.c55e16b2.js.map",
+    "453.3852239a.chunk.js.map": "/revcomp/static/js/453.3852239a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a0a9bdad.css",
+    "static/js/main.c55e16b2.js"
+  ]
+}
