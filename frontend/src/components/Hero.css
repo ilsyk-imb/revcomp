@@ -1,0 +1,30 @@
+.hero {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 48px 24px 32px;
+}
+
+.hero__title {
+  font-size: var(--font-size-hero);
+  font-weight: 800;
+  margin: 0 0 8px;
+  color: var(--color-text);
+}
+
+.hero__subtitle {
+  font-size: var(--font-size-subtitle);
+  font-weight: 600;
+  margin: 0;
+  color: var(--color-text);
+}
+
+@media (max-width: 900px) {
+  .hero__title {
+    font-size: 28px;
+  }
+
+  .hero__subtitle {
+    font-size: 18px;
+  }
+}

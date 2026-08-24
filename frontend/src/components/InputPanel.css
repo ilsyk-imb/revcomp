@@ -1,0 +1,45 @@
+.panel {
+  border-radius: var(--radius-card);
+  padding: var(--spacing-card-padding);
+  box-shadow: var(--shadow-card);
+}
+
+.panel__title {
+  font-size: var(--font-size-card-title);
+  font-weight: 700;
+  margin: 0 0 16px;
+  color: var(--color-text);
+}
+
+.panel--input {
+  background: var(--color-card-blue);
+}
+
+.panel__textarea {
+  width: 100%;
+  min-height: 160px;
+  border: 1.5px solid var(--color-border-dark);
+  border-radius: 6px;
+  padding: 12px;
+  font-family: var(--font-mono);
+  font-size: var(--font-size-body);
+  color: var(--color-text);
+  background: var(--color-white);
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+.panel__textarea:focus {
+  outline: 2px solid var(--color-navy);
+  outline-offset: 1px;
+}
+
+.panel__helper {
+  font-size: var(--font-size-small);
+  color: var(--color-text);
+  margin: 8px 0 16px;
+}
+
+.panel__submit {
+  width: 100%;
+}

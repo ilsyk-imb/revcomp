@@ -1,0 +1,47 @@
+.panel--output {
+  background: var(--color-card-gray);
+  display: flex;
+  flex-direction: column;
+}
+
+.output-box {
+  position: relative;
+  min-height: 160px;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  padding: 12px;
+  padding-bottom: 52px;
+  background: var(--color-white);
+  box-sizing: border-box;
+}
+
+.output-box__text,
+.output-box__placeholder {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: var(--font-size-body);
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+.output-box__text {
+  color: var(--color-text);
+}
+
+.output-box__placeholder {
+  color: var(--color-text-muted);
+}
+
+.output-box__actions {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  display: flex;
+  gap: 8px;
+}
+
+.panel__warning {
+  font-size: var(--font-size-small);
+  color: var(--color-text-muted);
+  margin: 12px 0 0;
+}
